@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Daoudsfouli",
 			"Hakim1bal"
 		]
 	},
@@ -11,6 +12,7 @@
 	"submit": "ⴰⵣⵏ",
 	"hide_settings": "ⵙⵏⵜⵍ ⵜⵉⵙⵖⴰⵍ",
 	"settings_show": "ⵙⴽⵏ",
+	"settings_redirects": "ⵜⵉⵙⵏⴰⵡⵉⵏ ⵏ ⵓⵙⵎⴰⵜⵜⵉ",
 	"new": "ⴰⵎⴰⵢⵏⵓ",
 	"bot": "ⴰⴱⵓⵜ",
 	"editor": "ⴰⵎⵙⵙⵏⴼⵍ",

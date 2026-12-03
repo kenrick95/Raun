@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Les Meloures",
-			"Robby"
+			"Robby",
+			"Volvox"
 		]
 	},
 	"filter": "Filter",
@@ -22,7 +23,7 @@
 	"settings_editor_edits": "Ännerunge vun Editeuren",
 	"settings_admin_edits": "Ännerunge vun Administrateuren",
 	"settings_other_edits": "Aner Ännerungen",
-	"settings_more_entries": "Nei Rubriken net automatesch weisen",
+	"settings_more_entries": "Nei Rubricken net automatesch weisen",
 	"new": "nei",
 	"minor": "kleng",
 	"anon": "anonym",

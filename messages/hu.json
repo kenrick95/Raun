@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Csega",
-			"Dj"
+			"Dj",
+			"Koko1998"
 		]
 	},
 	"filter": "Szűrő",
@@ -10,6 +11,8 @@
 	"settings_tool": "Eszközök",
 	"language": "Nyelv",
 	"project": "Projekt",
+	"hide_settings": "Beállítások elrejtése",
+	"show_settings": "Beállítások megjelenítése",
 	"settings_show": "Megjelenítés",
 	"settings_bot_edits": "Bot szerkesztések",
 	"settings_anon_edits": "Anon szerkesztések",
